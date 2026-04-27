@@ -1,0 +1,14 @@
+package com.karthik.hotelbooking.model;
+
+public enum NotificationType {
+    BOOKING_CONFIRMATION,
+    BOOKING_CANCELLED,
+    BOOKING_REMINDER,
+    PAYMENT_CONFIRMATION,
+    PAYMENT_FAILED,
+    REVIEW_SUBMITTED,
+    ADMIN_NEW_BOOKING,
+    ADMIN_BOOKING_CANCELLED,
+    WELCOME_EMAIL
+}
+
